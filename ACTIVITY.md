@@ -2,6 +2,7 @@
 
 This is a continually evolving, albeit incomplete, public record of incidents in which SEAL 911 has played a pivotal role in their resolution.
 
+- [ApeChain incident resolution](https://x.com/apecoin/status/2128610021529325674)
 - [Bebop incident resolution](https://x.com/bebop_dex/status/2129674584764891244)
 - [Krystal incident resolution](https://x.com/KrystalDeFi/status/2127264609681981453)
 - [Fluidkey incident resolution](https://docs.fluidkey.com/security/incident-2026-11-19)
